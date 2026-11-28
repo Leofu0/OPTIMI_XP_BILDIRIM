@@ -1,65 +1,65 @@
 {
-  "son_guncelleme": "2026-11-29 00:31:13",
+  "son_guncelleme": "2026-11-29 00:35:43",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
       "xp": 12450
     },
-    "CiddiyetLutfen": {
+    "canim": {
       "sira": 2,
+      "xp": 12300
+    },
+    "CiddiyetLutfen": {
+      "sira": 3,
       "xp": 12040
     },
     "Metsy": {
-      "sira": 3,
+      "sira": 4,
       "xp": 11810
     },
     "Soleill": {
-      "sira": 4,
+      "sira": 5,
       "xp": 11800
     },
     "Ketcap": {
-      "sira": 5,
+      "sira": 6,
       "xp": 11750
     },
     "AhBeAbii": {
-      "sira": 6,
+      "sira": 7,
       "xp": 11490
     },
     "LABDARDAB": {
-      "sira": 7,
-      "xp": 11200
-    },
-    "Shiro_rv": {
       "sira": 8,
       "xp": 11200
     },
-    "Nanca": {
+    "Shiro_rv": {
       "sira": 9,
+      "xp": 11200
+    },
+    "Nanca": {
+      "sira": 10,
       "xp": 10050
     },
     "Ghobes": {
-      "sira": 10,
-      "xp": 9700
-    },
-    "camper": {
       "sira": 11,
       "xp": 9700
     },
-    "cerme": {
+    "camper": {
       "sira": 12,
+      "xp": 9700
+    },
+    "cerme": {
+      "sira": 13,
       "xp": 9600
     },
     "Els": {
-      "sira": 13,
+      "sira": 14,
       "xp": 8850
     },
     "berkxd": {
-      "sira": 14,
-      "xp": 8750
-    },
-    "canim": {
       "sira": 15,
-      "xp": 8230
+      "xp": 8750
     },
     "Xdmuratabixd": {
       "sira": 16,
