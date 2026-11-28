@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-11-28 22:31:05",
+  "son_guncelleme": "2026-11-28 22:35:47",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
@@ -49,13 +49,13 @@
       "sira": 12,
       "xp": 9600
     },
-    "berkxd": {
-      "sira": 13,
-      "xp": 8750
-    },
     "Els": {
+      "sira": 13,
+      "xp": 8850
+    },
+    "berkxd": {
       "sira": 14,
-      "xp": 8350
+      "xp": 8750
     },
     "canim": {
       "sira": 15,
