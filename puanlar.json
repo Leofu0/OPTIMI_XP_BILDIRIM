@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-11-29 11:35:46",
+  "son_guncelleme": "2026-11-29 11:40:54",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
@@ -61,25 +61,25 @@
       "sira": 15,
       "xp": 8750
     },
-    "Xdmuratabixd": {
+    "TheSertey": {
       "sira": 16,
+      "xp": 7550
+    },
+    "Xdmuratabixd": {
+      "sira": 17,
       "xp": 7350
     },
     "Lhymne": {
-      "sira": 17,
+      "sira": 18,
       "xp": 7150
     },
     "BrokenNeck": {
-      "sira": 18,
+      "sira": 19,
       "xp": 7100
     },
     "xoxo": {
-      "sira": 19,
-      "xp": 7050
-    },
-    "victrix": {
       "sira": 20,
-      "xp": 6900
+      "xp": 7050
     }
   }
 }
