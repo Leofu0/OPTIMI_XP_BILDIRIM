@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-11-29 03:55:47",
+  "son_guncelleme": "2026-11-29 04:01:26",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
@@ -13,13 +13,13 @@
       "sira": 3,
       "xp": 12040
     },
-    "Ketcap": {
-      "sira": 4,
-      "xp": 11850
-    },
     "Metsy": {
+      "sira": 4,
+      "xp": 11860
+    },
+    "Ketcap": {
       "sira": 5,
-      "xp": 11810
+      "xp": 11850
     },
     "Soleill": {
       "sira": 6,
