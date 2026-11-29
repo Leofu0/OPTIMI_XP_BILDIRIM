@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-11-29 21:05:45",
+  "son_guncelleme": "2026-11-29 21:10:50",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
@@ -69,17 +69,17 @@
       "sira": 17,
       "xp": 7350
     },
-    "Lhymne": {
+    "BrokenNeck": {
       "sira": 18,
-      "xp": 7150
+      "xp": 7200
     },
-    "xoxo": {
+    "Lhymne": {
       "sira": 19,
       "xp": 7150
     },
-    "BrokenNeck": {
+    "xoxo": {
       "sira": 20,
-      "xp": 7100
+      "xp": 7150
     }
   }
 }
