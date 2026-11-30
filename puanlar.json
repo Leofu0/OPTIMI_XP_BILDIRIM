@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-11-30 11:25:45",
+  "son_guncelleme": "2026-11-30 11:31:11",
   "ilk_30_tablosu": {
     "Alvenna": {
       "sira": 1,
       "xp": 12820
     },
-    "CiddiyetLutfen": {
-      "sira": 2,
-      "xp": 12490
-    },
     "canim": {
+      "sira": 2,
+      "xp": 12650
+    },
+    "CiddiyetLutfen": {
       "sira": 3,
-      "xp": 12400
+      "xp": 12490
     },
     "Soleill": {
       "sira": 4,
