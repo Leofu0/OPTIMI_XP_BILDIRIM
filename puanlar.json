@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-14 22:11:17",
+  "son_guncelleme": "2026-12-14 22:16:07",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -65,13 +65,13 @@
       "sira": 16,
       "xp": 200
     },
-    "Lhymne": {
-      "sira": 17,
-      "xp": 150
-    },
     "Tanay": {
+      "sira": 17,
+      "xp": 200
+    },
+    "Lhymne": {
       "sira": 18,
-      "xp": 100
+      "xp": 150
     },
     "Kudrethan": {
       "sira": 19,
