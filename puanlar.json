@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-14 03:36:07",
+  "son_guncelleme": "2026-12-14 03:40:56",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -41,21 +41,21 @@
       "sira": 10,
       "xp": 400
     },
-    "but": {
+    "Nightie": {
       "sira": 11,
-      "xp": 200
+      "xp": 400
     },
-    "Ayazesd": {
+    "but": {
       "sira": 12,
       "xp": 200
     },
-    "Tanay": {
+    "Ayazesd": {
       "sira": 13,
-      "xp": 100
+      "xp": 200
     },
-    "Nightie": {
+    "Tanay": {
       "sira": 14,
-      "xp": 50
+      "xp": 100
     }
   }
 }
