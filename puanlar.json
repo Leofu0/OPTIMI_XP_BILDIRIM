@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-14 07:15:52",
+  "son_guncelleme": "2026-12-14 07:20:50",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -55,6 +55,10 @@
     },
     "Tanay": {
       "sira": 14,
+      "xp": 100
+    },
+    "Kudrethan": {
+      "sira": 15,
       "xp": 100
     }
   }
