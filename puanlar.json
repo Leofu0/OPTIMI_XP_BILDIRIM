@@ -1,55 +1,55 @@
 {
-  "son_guncelleme": "2026-12-16 00:56:07",
+  "son_guncelleme": "2026-12-16 01:01:30",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 4400
+      "xp": 4450
     },
     "mrCPD": {
       "sira": 2,
       "xp": 4150
     },
-    "catries": {
-      "sira": 3,
-      "xp": 4120
-    },
     "Ketcap": {
+      "sira": 3,
+      "xp": 4150
+    },
+    "catries": {
       "sira": 4,
-      "xp": 4100
+      "xp": 4120
     },
     "Tanay": {
       "sira": 5,
       "xp": 3650
     },
-    "Lvuexemble": {
+    "Riah": {
       "sira": 6,
-      "xp": 3450
+      "xp": 3550
     },
-    "YemreM": {
+    "Lvuexemble": {
       "sira": 7,
       "xp": 3450
     },
-    "LABDARDAB": {
+    "YemreM": {
       "sira": 8,
+      "xp": 3450
+    },
+    "LABDARDAB": {
+      "sira": 9,
       "xp": 3350
     },
     "Shiba": {
-      "sira": 9,
+      "sira": 10,
       "xp": 2550
     },
     "Akhilleus": {
-      "sira": 10,
+      "sira": 11,
       "xp": 1150
     },
     "Nightie": {
-      "sira": 11,
+      "sira": 12,
       "xp": 1100
     },
     "Rhaaeegar": {
-      "sira": 12,
-      "xp": 1050
-    },
-    "Riah": {
       "sira": 13,
       "xp": 1050
     },
