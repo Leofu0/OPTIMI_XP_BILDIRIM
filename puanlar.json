@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-12-15 20:21:10",
+  "son_guncelleme": "2026-12-15 20:25:36",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
       "xp": 3850
     },
-    "mrCPD": {
-      "sira": 2,
-      "xp": 3550
-    },
     "catries": {
+      "sira": 2,
+      "xp": 3570
+    },
+    "mrCPD": {
       "sira": 3,
-      "xp": 3520
+      "xp": 3550
     },
     "Ketcap": {
       "sira": 4,
