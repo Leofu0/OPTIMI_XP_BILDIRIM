@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-15 03:35:47",
+  "son_guncelleme": "2026-12-15 03:40:46",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -17,11 +17,11 @@
       "sira": 4,
       "xp": 3350
     },
-    "Ketcap": {
-      "sira": 5,
-      "xp": 950
-    },
     "Riah": {
+      "sira": 5,
+      "xp": 1000
+    },
+    "Ketcap": {
       "sira": 6,
       "xp": 950
     },
