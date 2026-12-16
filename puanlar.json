@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-12-17 00:01:03",
+  "son_guncelleme": "2026-12-17 00:05:46",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 5020
-    },
-    "catries": {
-      "sira": 2,
-      "xp": 4670
+      "xp": 5070
     },
     "Ketcap": {
+      "sira": 2,
+      "xp": 4750
+    },
+    "catries": {
       "sira": 3,
-      "xp": 4650
+      "xp": 4670
     },
     "Tanay": {
       "sira": 4,
@@ -73,11 +73,11 @@
       "sira": 18,
       "xp": 900
     },
-    "Beyfendi006": {
+    "xoxo": {
       "sira": 19,
-      "xp": 800
+      "xp": 900
     },
-    "hacktan": {
+    "Beyfendi006": {
       "sira": 20,
       "xp": 800
     }
