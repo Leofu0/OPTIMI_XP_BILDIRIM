@@ -1,9 +1,9 @@
 {
-  "son_guncelleme": "2026-12-16 23:55:49",
+  "son_guncelleme": "2026-12-17 00:01:03",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 4970
+      "xp": 5020
     },
     "catries": {
       "sira": 2,
@@ -13,17 +13,17 @@
       "sira": 3,
       "xp": 4650
     },
-    "mrCPD": {
+    "Tanay": {
       "sira": 4,
+      "xp": 4300
+    },
+    "mrCPD": {
+      "sira": 5,
       "xp": 4150
     },
     "YemreM": {
-      "sira": 5,
-      "xp": 4050
-    },
-    "Tanay": {
       "sira": 6,
-      "xp": 3750
+      "xp": 4050
     },
     "Riah": {
       "sira": 7,
