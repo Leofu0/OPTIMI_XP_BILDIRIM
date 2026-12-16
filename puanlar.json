@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-12-16 23:45:48",
+  "son_guncelleme": "2026-12-16 23:50:48",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
       "xp": 4970
     },
-    "Ketcap": {
-      "sira": 2,
-      "xp": 4650
-    },
     "catries": {
+      "sira": 2,
+      "xp": 4670
+    },
+    "Ketcap": {
       "sira": 3,
-      "xp": 4170
+      "xp": 4650
     },
     "mrCPD": {
       "sira": 4,
@@ -45,13 +45,13 @@
       "sira": 11,
       "xp": 2550
     },
-    "Akhilleus": {
-      "sira": 12,
-      "xp": 1650
-    },
     "Nightie": {
+      "sira": 12,
+      "xp": 1700
+    },
+    "Akhilleus": {
       "sira": 13,
-      "xp": 1200
+      "xp": 1650
     },
     "Rhaaeegar": {
       "sira": 14,
