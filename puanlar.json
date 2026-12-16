@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-16 21:01:14",
+  "son_guncelleme": "2026-12-16 21:05:50",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -17,21 +17,21 @@
       "sira": 4,
       "xp": 4150
     },
-    "Tanay": {
+    "YemreM": {
       "sira": 5,
+      "xp": 4050
+    },
+    "Tanay": {
+      "sira": 6,
       "xp": 3750
     },
     "Riah": {
-      "sira": 6,
+      "sira": 7,
       "xp": 3600
     },
     "Lvuexemble": {
-      "sira": 7,
-      "xp": 3550
-    },
-    "YemreM": {
       "sira": 8,
-      "xp": 3450
+      "xp": 3550
     },
     "LABDARDAB": {
       "sira": 9,
