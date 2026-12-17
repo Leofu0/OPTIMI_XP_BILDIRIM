@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-18 01:10:45",
+  "son_guncelleme": "2026-12-18 01:16:01",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -25,13 +25,13 @@
       "sira": 6,
       "xp": 4450
     },
-    "Lvuexemble": {
-      "sira": 7,
-      "xp": 4200
-    },
     "YemreM": {
+      "sira": 7,
+      "xp": 4250
+    },
+    "Lvuexemble": {
       "sira": 8,
-      "xp": 4150
+      "xp": 4200
     },
     "Shiba": {
       "sira": 9,
