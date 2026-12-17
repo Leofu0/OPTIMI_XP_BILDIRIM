@@ -1,21 +1,21 @@
 {
-  "son_guncelleme": "2026-12-17 20:10:48",
+  "son_guncelleme": "2026-12-17 20:16:17",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 5090
-    },
-    "catries": {
-      "sira": 2,
-      "xp": 4770
+      "xp": 5140
     },
     "Ketcap": {
-      "sira": 3,
-      "xp": 4750
+      "sira": 2,
+      "xp": 4800
     },
     "mrCPD": {
+      "sira": 3,
+      "xp": 4800
+    },
+    "catries": {
       "sira": 4,
-      "xp": 4750
+      "xp": 4770
     },
     "Tanay": {
       "sira": 5,
@@ -23,7 +23,7 @@
     },
     "Riah": {
       "sira": 6,
-      "xp": 4200
+      "xp": 4250
     },
     "YemreM": {
       "sira": 7,
@@ -31,7 +31,7 @@
     },
     "Lvuexemble": {
       "sira": 8,
-      "xp": 3650
+      "xp": 3700
     },
     "LABDARDAB": {
       "sira": 9,
@@ -47,13 +47,13 @@
     },
     "Nightie": {
       "sira": 12,
+      "xp": 1850
+    },
+    "Rhaaeegar": {
+      "sira": 13,
       "xp": 1800
     },
     "Akhilleus": {
-      "sira": 13,
-      "xp": 1750
-    },
-    "Rhaaeegar": {
       "sira": 14,
       "xp": 1750
     },
@@ -61,17 +61,17 @@
       "sira": 15,
       "xp": 1400
     },
-    "hollov": {
-      "sira": 16,
-      "xp": 1250
-    },
     "MKS": {
-      "sira": 17,
-      "xp": 1250
+      "sira": 16,
+      "xp": 1300
     },
     "aez": {
+      "sira": 17,
+      "xp": 1300
+    },
+    "hollov": {
       "sira": 18,
-      "xp": 1250
+      "xp": 1300
     },
     "Sayes": {
       "sira": 19,
