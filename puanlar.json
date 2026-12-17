@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-17 19:46:06",
+  "son_guncelleme": "2026-12-17 19:55:09",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -69,17 +69,17 @@
       "sira": 17,
       "xp": 1250
     },
-    "Sayes": {
+    "aez": {
       "sira": 18,
+      "xp": 1250
+    },
+    "Sayes": {
+      "sira": 19,
       "xp": 1200
     },
     "Nadezhda": {
-      "sira": 19,
-      "xp": 1050
-    },
-    "Pauble": {
       "sira": 20,
-      "xp": 1000
+      "xp": 1050
     }
   }
 }
