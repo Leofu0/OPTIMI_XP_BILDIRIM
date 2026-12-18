@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-18 05:15:55",
+  "son_guncelleme": "2026-12-18 05:21:26",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -65,15 +65,15 @@
       "sira": 16,
       "xp": 1800
     },
-    "Beyfendi006": {
+    "hollov": {
       "sira": 17,
+      "xp": 1600
+    },
+    "Beyfendi006": {
+      "sira": 18,
       "xp": 1450
     },
     "MKS": {
-      "sira": 18,
-      "xp": 1300
-    },
-    "hollov": {
       "sira": 19,
       "xp": 1300
     },
