@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-20 00:41:01",
+  "son_guncelleme": "2026-12-20 00:45:58",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -9,11 +9,11 @@
       "sira": 2,
       "xp": 5660
     },
-    "mrCPD": {
-      "sira": 3,
-      "xp": 5200
-    },
     "Ketcap": {
+      "sira": 3,
+      "xp": 5300
+    },
+    "mrCPD": {
       "sira": 4,
       "xp": 5200
     },
