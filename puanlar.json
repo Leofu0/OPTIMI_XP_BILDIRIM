@@ -1,17 +1,17 @@
 {
-  "son_guncelleme": "2026-12-20 00:45:58",
+  "son_guncelleme": "2026-12-20 00:50:50",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
       "xp": 6320
     },
-    "tarkinox": {
-      "sira": 2,
-      "xp": 5660
-    },
     "Ketcap": {
+      "sira": 2,
+      "xp": 6300
+    },
+    "tarkinox": {
       "sira": 3,
-      "xp": 5300
+      "xp": 5660
     },
     "mrCPD": {
       "sira": 4,
@@ -47,7 +47,7 @@
     },
     "Nadezhda": {
       "sira": 12,
-      "xp": 2300
+      "xp": 2400
     },
     "Nightie": {
       "sira": 13,
