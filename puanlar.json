@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-20 11:01:12",
+  "son_guncelleme": "2026-12-20 11:05:40",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -49,33 +49,33 @@
       "sira": 12,
       "xp": 2800
     },
-    "Nadezhda": {
+    "Sayes": {
       "sira": 13,
+      "xp": 2750
+    },
+    "Nadezhda": {
+      "sira": 14,
       "xp": 2400
     },
     "Nightie": {
-      "sira": 14,
+      "sira": 15,
       "xp": 2250
     },
     "Rhaaeegar": {
-      "sira": 15,
-      "xp": 2200
-    },
-    "Akhilleus": {
       "sira": 16,
       "xp": 2200
     },
-    "aez": {
+    "Akhilleus": {
       "sira": 17,
+      "xp": 2200
+    },
+    "aez": {
+      "sira": 18,
       "xp": 1800
     },
     "MKS": {
-      "sira": 18,
-      "xp": 1700
-    },
-    "Sayes": {
       "sira": 19,
-      "xp": 1650
+      "xp": 1700
     },
     "Leofu": {
       "sira": 20,
