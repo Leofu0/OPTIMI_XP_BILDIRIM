@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-21 20:05:46",
+  "son_guncelleme": "2026-12-21 20:10:42",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -57,17 +57,17 @@
       "sira": 14,
       "xp": 3400
     },
-    "BrokenNeck": {
+    "hollov": {
       "sira": 15,
+      "xp": 3150
+    },
+    "BrokenNeck": {
+      "sira": 16,
       "xp": 3000
     },
     "MKS": {
-      "sira": 16,
-      "xp": 2900
-    },
-    "hollov": {
       "sira": 17,
-      "xp": 2850
+      "xp": 2900
     },
     "Sayes": {
       "sira": 18,
