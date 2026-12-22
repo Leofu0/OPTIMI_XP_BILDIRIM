@@ -1,37 +1,37 @@
 {
-  "son_guncelleme": "2026-12-22 20:45:43",
+  "son_guncelleme": "2026-12-22 20:51:07",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 7110
+      "xp": 7160
     },
     "catries": {
       "sira": 2,
-      "xp": 6780
+      "xp": 6830
     },
     "Ketcap": {
       "sira": 3,
-      "xp": 6750
+      "xp": 6800
     },
     "mrCPD": {
       "sira": 4,
-      "xp": 6750
+      "xp": 6800
     },
     "Riah": {
       "sira": 5,
-      "xp": 6700
+      "xp": 6750
     },
     "Tanay": {
       "sira": 6,
       "xp": 5150
     },
-    "YemreM": {
-      "sira": 7,
-      "xp": 4450
-    },
     "Lvuexemble": {
+      "sira": 7,
+      "xp": 4650
+    },
+    "YemreM": {
       "sira": 8,
-      "xp": 4300
+      "xp": 4450
     },
     "Nightie": {
       "sira": 9,
@@ -71,7 +71,7 @@
     },
     "Paramore": {
       "sira": 18,
-      "xp": 2900
+      "xp": 2950
     },
     "Sayes": {
       "sira": 19,
