@@ -1,85 +1,85 @@
 {
-  "son_guncelleme": "2026-12-22 23:20:53",
+  "son_guncelleme": "2026-12-22 23:25:46",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
       "xp": 10160
     },
-    "mrCPD": {
+    "catries": {
       "sira": 2,
+      "xp": 9830
+    },
+    "mrCPD": {
+      "sira": 3,
       "xp": 9800
     },
+    "Riah": {
+      "sira": 4,
+      "xp": 9750
+    },
     "Lvuexemble": {
-      "sira": 3,
+      "sira": 5,
       "xp": 7700
     },
     "Ketcap": {
-      "sira": 4,
-      "xp": 7300
-    },
-    "catries": {
-      "sira": 5,
-      "xp": 6830
-    },
-    "Riah": {
       "sira": 6,
-      "xp": 6750
+      "xp": 7300
     },
     "Shiba": {
       "sira": 7,
       "xp": 6650
     },
-    "BrokenNeck": {
+    "Akhilleus": {
       "sira": 8,
+      "xp": 6650
+    },
+    "BrokenNeck": {
+      "sira": 9,
       "xp": 6150
     },
     "Paramore": {
-      "sira": 9,
+      "sira": 10,
       "xp": 5950
     },
     "Tanay": {
-      "sira": 10,
+      "sira": 11,
       "xp": 5150
     },
     "Pauble": {
-      "sira": 11,
-      "xp": 5000
-    },
-    "Beyfendi006": {
       "sira": 12,
       "xp": 5000
     },
-    "YemreM": {
+    "Beyfendi006": {
       "sira": 13,
+      "xp": 5000
+    },
+    "YemreM": {
+      "sira": 14,
       "xp": 4450
     },
+    "TYADevo": {
+      "sira": 15,
+      "xp": 4300
+    },
     "1V9": {
-      "sira": 14,
+      "sira": 16,
       "xp": 4200
     },
     "SaviorJea": {
-      "sira": 15,
+      "sira": 17,
       "xp": 4200
     },
-    "Akhilleus": {
-      "sira": 16,
-      "xp": 4150
-    },
     "misticall": {
-      "sira": 17,
+      "sira": 18,
       "xp": 4100
     },
     "hodor": {
-      "sira": 18,
-      "xp": 3950
-    },
-    "canayaz": {
       "sira": 19,
       "xp": 3950
     },
-    "Nightie": {
+    "canayaz": {
       "sira": 20,
-      "xp": 3850
+      "xp": 3950
     }
   }
 }
