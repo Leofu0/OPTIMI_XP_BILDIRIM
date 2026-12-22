@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-23 00:25:45",
+  "son_guncelleme": "2026-12-23 00:30:58",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -25,61 +25,61 @@
       "sira": 6,
       "xp": 7400
     },
-    "Shiba": {
+    "Rhaaeegar": {
       "sira": 7,
-      "xp": 6650
+      "xp": 6800
     },
-    "Akhilleus": {
+    "Shiba": {
       "sira": 8,
       "xp": 6650
     },
-    "BrokenNeck": {
+    "Akhilleus": {
       "sira": 9,
+      "xp": 6650
+    },
+    "BrokenNeck": {
+      "sira": 10,
       "xp": 6150
     },
     "Paramore": {
-      "sira": 10,
+      "sira": 11,
       "xp": 5950
     },
     "Tanay": {
-      "sira": 11,
+      "sira": 12,
       "xp": 5150
     },
     "Pauble": {
-      "sira": 12,
-      "xp": 5000
-    },
-    "Beyfendi006": {
       "sira": 13,
       "xp": 5000
     },
-    "YemreM": {
+    "Beyfendi006": {
       "sira": 14,
-      "xp": 4450
+      "xp": 5000
     },
-    "Teralol": {
+    "YemreM": {
       "sira": 15,
       "xp": 4450
     },
-    "TYADevo": {
+    "Teralol": {
       "sira": 16,
+      "xp": 4450
+    },
+    "TYADevo": {
+      "sira": 17,
       "xp": 4300
     },
     "1V9": {
-      "sira": 17,
-      "xp": 4200
-    },
-    "SaviorJea": {
       "sira": 18,
       "xp": 4200
     },
-    "misticall": {
+    "SaviorJea": {
       "sira": 19,
-      "xp": 4100
+      "xp": 4200
     },
-    "hodor": {
+    "misticall": {
       "sira": 20,
-      "xp": 3950
+      "xp": 4100
     }
   }
 }
