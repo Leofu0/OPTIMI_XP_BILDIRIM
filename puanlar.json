@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-24 02:12:05",
+  "son_guncelleme": "2026-12-24 02:15:55",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -73,13 +73,13 @@
       "sira": 18,
       "xp": 4800
     },
-    "misticall": {
+    "Hako001": {
       "sira": 19,
-      "xp": 4650
+      "xp": 4800
     },
-    "canayaz": {
+    "misticall": {
       "sira": 20,
-      "xp": 4600
+      "xp": 4650
     }
   }
 }
