@@ -1,21 +1,21 @@
 {
-  "son_guncelleme": "2026-12-23 23:05:30",
+  "son_guncelleme": "2026-12-23 23:14:34",
   "ilk_30_tablosu": {
-    "mrCPD": {
+    "catries": {
       "sira": 1,
+      "xp": 10480
+    },
+    "mrCPD": {
+      "sira": 2,
       "xp": 10450
     },
     "Riah": {
-      "sira": 2,
+      "sira": 3,
       "xp": 10400
     },
     "tarkinox": {
-      "sira": 3,
-      "xp": 10310
-    },
-    "catries": {
       "sira": 4,
-      "xp": 9980
+      "xp": 10310
     },
     "Lvuexemble": {
       "sira": 5,
@@ -29,21 +29,21 @@
       "sira": 7,
       "xp": 7300
     },
-    "Rhaaeegar": {
+    "Shiba": {
       "sira": 8,
+      "xp": 7150
+    },
+    "Rhaaeegar": {
+      "sira": 9,
       "xp": 6950
     },
-    "Shiba": {
-      "sira": 9,
-      "xp": 6650
+    "BrokenNeck": {
+      "sira": 10,
+      "xp": 6800
     },
     "MKS": {
-      "sira": 10,
-      "xp": 6350
-    },
-    "BrokenNeck": {
       "sira": 11,
-      "xp": 6200
+      "xp": 6350
     },
     "Pauble": {
       "sira": 12,
