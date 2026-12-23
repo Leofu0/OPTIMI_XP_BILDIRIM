@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-23 23:15:51",
+  "son_guncelleme": "2026-12-23 23:25:49",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -41,21 +41,21 @@
       "sira": 10,
       "xp": 6800
     },
-    "MKS": {
+    "Paramore": {
       "sira": 11,
+      "xp": 6600
+    },
+    "MKS": {
+      "sira": 12,
       "xp": 6350
     },
-    "Pauble": {
-      "sira": 12,
-      "xp": 6100
-    },
-    "Paramore": {
-      "sira": 13,
-      "xp": 6100
-    },
     "izzy": {
+      "sira": 13,
+      "xp": 6300
+    },
+    "Pauble": {
       "sira": 14,
-      "xp": 5750
+      "xp": 6100
     },
     "Tanay": {
       "sira": 15,
