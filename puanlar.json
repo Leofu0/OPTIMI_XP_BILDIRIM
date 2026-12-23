@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-23 14:40:57",
+  "son_guncelleme": "2026-12-23 14:46:05",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -61,23 +61,23 @@
       "sira": 15,
       "xp": 5000
     },
-    "YemreM": {
+    "kosbadaro1": {
       "sira": 16,
-      "xp": 4450
+      "xp": 4800
     },
-    "Teralol": {
+    "YemreM": {
       "sira": 17,
       "xp": 4450
     },
-    "TYADevo": {
+    "Teralol": {
       "sira": 18,
+      "xp": 4450
+    },
+    "TYADevo": {
+      "sira": 19,
       "xp": 4300
     },
     "1V9": {
-      "sira": 19,
-      "xp": 4200
-    },
-    "SaviorJea": {
       "sira": 20,
       "xp": 4200
     }
