@@ -1,21 +1,21 @@
 {
-  "son_guncelleme": "2026-12-23 23:55:44",
+  "son_guncelleme": "2026-12-24 00:00:59",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
-      "xp": 10480
+      "xp": 10580
     },
     "mrCPD": {
       "sira": 2,
       "xp": 10450
     },
-    "Riah": {
-      "sira": 3,
-      "xp": 10400
-    },
     "tarkinox": {
+      "sira": 3,
+      "xp": 10410
+    },
+    "Riah": {
       "sira": 4,
-      "xp": 10310
+      "xp": 10400
     },
     "Lvuexemble": {
       "sira": 5,
