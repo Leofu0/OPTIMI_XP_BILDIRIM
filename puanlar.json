@@ -1,21 +1,21 @@
 {
-  "son_guncelleme": "2026-12-23 22:55:49",
+  "son_guncelleme": "2026-12-23 23:05:30",
   "ilk_30_tablosu": {
-    "tarkinox": {
+    "mrCPD": {
       "sira": 1,
+      "xp": 10450
+    },
+    "Riah": {
+      "sira": 2,
+      "xp": 10400
+    },
+    "tarkinox": {
+      "sira": 3,
       "xp": 10310
     },
     "catries": {
-      "sira": 2,
-      "xp": 9980
-    },
-    "mrCPD": {
-      "sira": 3,
-      "xp": 9950
-    },
-    "Riah": {
       "sira": 4,
-      "xp": 9900
+      "xp": 9980
     },
     "Lvuexemble": {
       "sira": 5,
@@ -25,13 +25,13 @@
       "sira": 6,
       "xp": 7450
     },
-    "Rhaaeegar": {
-      "sira": 7,
-      "xp": 6950
-    },
     "Akhilleus": {
+      "sira": 7,
+      "xp": 7300
+    },
+    "Rhaaeegar": {
       "sira": 8,
-      "xp": 6800
+      "xp": 6950
     },
     "Shiba": {
       "sira": 9,
@@ -69,17 +69,17 @@
       "sira": 17,
       "xp": 4850
     },
-    "Teralol": {
+    "SaviorJea": {
       "sira": 18,
-      "xp": 4500
+      "xp": 4800
     },
-    "YemreM": {
+    "misticall": {
       "sira": 19,
-      "xp": 4450
+      "xp": 4650
     },
-    "TYADevo": {
+    "Alvenna": {
       "sira": 20,
-      "xp": 4400
+      "xp": 4550
     }
   }
 }
