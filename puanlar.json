@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-25 01:35:58",
+  "son_guncelleme": "2026-12-25 01:41:10",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -25,13 +25,13 @@
       "sira": 6,
       "xp": 8390
     },
-    "Nightie": {
-      "sira": 7,
-      "xp": 7600
-    },
     "Akhilleus": {
+      "sira": 7,
+      "xp": 7700
+    },
+    "Nightie": {
       "sira": 8,
-      "xp": 7450
+      "xp": 7600
     },
     "Shiba": {
       "sira": 9,
