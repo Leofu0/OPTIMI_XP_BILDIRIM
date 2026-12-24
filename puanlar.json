@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-24 09:10:59",
+  "son_guncelleme": "2026-12-24 09:15:47",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -37,17 +37,17 @@
       "sira": 9,
       "xp": 6950
     },
-    "BrokenNeck": {
+    "MKS": {
       "sira": 10,
+      "xp": 6900
+    },
+    "BrokenNeck": {
+      "sira": 11,
       "xp": 6800
     },
     "Paramore": {
-      "sira": 11,
-      "xp": 6600
-    },
-    "MKS": {
       "sira": 12,
-      "xp": 6350
+      "xp": 6600
     },
     "izzy": {
       "sira": 13,
