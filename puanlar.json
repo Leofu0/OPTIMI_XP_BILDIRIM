@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-24 23:15:47",
+  "son_guncelleme": "2026-12-24 23:20:41",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -25,61 +25,61 @@
       "sira": 6,
       "xp": 8090
     },
-    "Akhilleus": {
+    "Nightie": {
       "sira": 7,
+      "xp": 7600
+    },
+    "Akhilleus": {
+      "sira": 8,
       "xp": 7400
     },
     "Shiba": {
-      "sira": 8,
+      "sira": 9,
       "xp": 7150
     },
     "Rhaaeegar": {
-      "sira": 9,
+      "sira": 10,
       "xp": 7050
     },
     "MKS": {
-      "sira": 10,
+      "sira": 11,
       "xp": 6950
     },
     "BrokenNeck": {
-      "sira": 11,
+      "sira": 12,
       "xp": 6900
     },
     "Pauble": {
-      "sira": 12,
-      "xp": 6700
-    },
-    "Paramore": {
       "sira": 13,
       "xp": 6700
     },
-    "izzy": {
+    "Paramore": {
       "sira": 14,
+      "xp": 6700
+    },
+    "izzy": {
+      "sira": 15,
       "xp": 6300
     },
     "xoxo": {
-      "sira": 15,
+      "sira": 16,
       "xp": 6100
     },
     "kosbadaro1": {
-      "sira": 16,
+      "sira": 17,
       "xp": 5950
     },
     "Tanay": {
-      "sira": 17,
+      "sira": 18,
       "xp": 5250
     },
     "Beyfendi006": {
-      "sira": 18,
+      "sira": 19,
       "xp": 5000
     },
     "SaviorJea": {
-      "sira": 19,
-      "xp": 4850
-    },
-    "Hako001": {
       "sira": 20,
-      "xp": 4800
+      "xp": 4850
     }
   }
 }
