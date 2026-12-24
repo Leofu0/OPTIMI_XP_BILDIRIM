@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-24 16:40:56",
+  "son_guncelleme": "2026-12-24 16:45:48",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -35,7 +35,7 @@
     },
     "Rhaaeegar": {
       "sira": 9,
-      "xp": 6950
+      "xp": 7000
     },
     "MKS": {
       "sira": 10,
@@ -57,17 +57,17 @@
       "sira": 14,
       "xp": 6100
     },
-    "Tanay": {
+    "kosbadaro1": {
       "sira": 15,
+      "xp": 5950
+    },
+    "Tanay": {
+      "sira": 16,
       "xp": 5250
     },
     "Beyfendi006": {
-      "sira": 16,
-      "xp": 5000
-    },
-    "kosbadaro1": {
       "sira": 17,
-      "xp": 4850
+      "xp": 5000
     },
     "SaviorJea": {
       "sira": 18,
