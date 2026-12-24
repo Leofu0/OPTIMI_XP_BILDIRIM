@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-25 01:16:16",
+  "son_guncelleme": "2026-12-25 01:20:44",
   "ilk_30_tablosu": {
     "catries": {
       "sira": 1,
@@ -49,11 +49,11 @@
       "sira": 12,
       "xp": 6900
     },
-    "Pauble": {
-      "sira": 13,
-      "xp": 6700
-    },
     "Paramore": {
+      "sira": 13,
+      "xp": 6750
+    },
+    "Pauble": {
       "sira": 14,
       "xp": 6700
     },
