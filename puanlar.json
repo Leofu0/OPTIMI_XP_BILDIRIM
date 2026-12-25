@@ -1,9 +1,9 @@
 {
-  "son_guncelleme": "2026-12-26 01:30:51",
+  "son_guncelleme": "2026-12-26 01:35:50",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 11310
+      "xp": 11810
     },
     "kapusonlucocuk": {
       "sira": 2,
@@ -25,17 +25,17 @@
       "sira": 6,
       "xp": 8490
     },
-    "Nightie": {
+    "Akhilleus": {
       "sira": 7,
+      "xp": 8250
+    },
+    "Nightie": {
+      "sira": 8,
       "xp": 7950
     },
     "Rhaaeegar": {
-      "sira": 8,
-      "xp": 7850
-    },
-    "Akhilleus": {
       "sira": 9,
-      "xp": 7700
+      "xp": 7850
     },
     "MKS": {
       "sira": 10,
