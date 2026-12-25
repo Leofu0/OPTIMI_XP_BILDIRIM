@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-25 17:06:03",
+  "son_guncelleme": "2026-12-25 17:10:49",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -37,13 +37,13 @@
       "sira": 9,
       "xp": 7700
     },
-    "Shiba": {
-      "sira": 10,
-      "xp": 7150
-    },
     "MKS": {
+      "sira": 10,
+      "xp": 7250
+    },
+    "Shiba": {
       "sira": 11,
-      "xp": 7000
+      "xp": 7150
     },
     "BrokenNeck": {
       "sira": 12,
