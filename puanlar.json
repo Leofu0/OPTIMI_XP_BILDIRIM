@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-27 01:11:10",
+  "son_guncelleme": "2026-12-27 01:16:16",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -57,13 +57,13 @@
       "sira": 14,
       "xp": 7150
     },
-    "Leofu": {
-      "sira": 15,
-      "xp": 7100
-    },
     "Paramore": {
+      "sira": 15,
+      "xp": 7150
+    },
+    "Leofu": {
       "sira": 16,
-      "xp": 7050
+      "xp": 7100
     },
     "Pauble": {
       "sira": 17,
