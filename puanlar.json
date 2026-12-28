@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-28 13:22:24",
+  "son_guncelleme": "2026-12-28 13:26:13",
   "ilk_30_tablosu": {
     "kapusonlucocuk": {
       "sira": 1,
@@ -37,13 +37,13 @@
       "sira": 9,
       "xp": 8050
     },
-    "birkk": {
-      "sira": 10,
-      "xp": 7450
-    },
     "BrokenNeck": {
+      "sira": 10,
+      "xp": 7750
+    },
+    "birkk": {
       "sira": 11,
-      "xp": 7400
+      "xp": 7450
     },
     "TheSertey": {
       "sira": 12,
