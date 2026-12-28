@@ -1,13 +1,13 @@
 {
-  "son_guncelleme": "2026-12-28 10:55:46",
+  "son_guncelleme": "2026-12-28 11:01:31",
   "ilk_30_tablosu": {
-    "tarkinox": {
-      "sira": 1,
-      "xp": 12260
-    },
     "kapusonlucocuk": {
+      "sira": 1,
+      "xp": 12490
+    },
+    "tarkinox": {
       "sira": 2,
-      "xp": 11990
+      "xp": 12260
     },
     "mrCPD": {
       "sira": 3,
