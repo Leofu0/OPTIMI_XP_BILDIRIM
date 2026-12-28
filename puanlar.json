@@ -1,21 +1,21 @@
 {
-  "son_guncelleme": "2026-12-28 13:50:55",
+  "son_guncelleme": "2026-12-28 13:55:52",
   "ilk_30_tablosu": {
     "kapusonlucocuk": {
       "sira": 1,
       "xp": 12490
     },
-    "mrCPD": {
+    "tarkinox": {
       "sira": 2,
-      "xp": 12400
+      "xp": 12260
+    },
+    "mrCPD": {
+      "sira": 3,
+      "xp": 11900
     },
     "Riah": {
-      "sira": 3,
-      "xp": 12350
-    },
-    "tarkinox": {
       "sira": 4,
-      "xp": 12260
+      "xp": 11850
     },
     "Nightie": {
       "sira": 5,
