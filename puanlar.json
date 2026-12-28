@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-28 03:15:51",
+  "son_guncelleme": "2026-12-28 03:20:53",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -25,13 +25,13 @@
       "sira": 6,
       "xp": 10900
     },
-    "Lvuexemble": {
-      "sira": 7,
-      "xp": 9400
-    },
     "Ketcap": {
+      "sira": 7,
+      "xp": 9480
+    },
+    "Lvuexemble": {
       "sira": 8,
-      "xp": 9130
+      "xp": 9400
     },
     "Rhaaeegar": {
       "sira": 9,
