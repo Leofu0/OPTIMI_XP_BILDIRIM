@@ -1,13 +1,13 @@
 {
-  "son_guncelleme": "2026-12-29 22:55:41",
+  "son_guncelleme": "2026-12-29 23:01:10",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 12410
+      "xp": 12910
     },
     "kapusonlucocuk": {
       "sira": 2,
-      "xp": 12140
+      "xp": 12640
     },
     "mrCPD": {
       "sira": 3,
@@ -69,17 +69,17 @@
       "sira": 17,
       "xp": 7250
     },
-    "Shiba": {
+    "izzy": {
       "sira": 18,
+      "xp": 7200
+    },
+    "Shiba": {
+      "sira": 19,
       "xp": 7150
     },
     "xoxo": {
-      "sira": 19,
-      "xp": 6400
-    },
-    "izzy": {
       "sira": 20,
-      "xp": 6350
+      "xp": 6400
     }
   }
 }
