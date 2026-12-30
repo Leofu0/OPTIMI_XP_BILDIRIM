@@ -1,33 +1,33 @@
 {
-  "son_guncelleme": "2026-12-30 23:55:41",
+  "son_guncelleme": "2026-12-31 00:01:05",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
-      "xp": 13630
+      "xp": 13730
     },
-    "kapusonlucocuk": {
+    "Ketcap": {
       "sira": 2,
-      "xp": 13340
+      "xp": 13380
     },
     "mrCPD": {
       "sira": 3,
-      "xp": 13250
+      "xp": 13350
+    },
+    "kapusonlucocuk": {
+      "sira": 4,
+      "xp": 13340
     },
     "Riah": {
-      "sira": 4,
+      "sira": 5,
       "xp": 12740
     },
     "Nightie": {
-      "sira": 5,
+      "sira": 6,
       "xp": 12200
     },
     "Akhilleus": {
-      "sira": 6,
-      "xp": 11900
-    },
-    "Ketcap": {
       "sira": 7,
-      "xp": 10330
+      "xp": 11900
     },
     "Lvuexemble": {
       "sira": 8,
