@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-30 03:01:03",
+  "son_guncelleme": "2026-12-30 03:05:45",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -13,13 +13,13 @@
       "sira": 3,
       "xp": 12650
     },
-    "Nightie": {
-      "sira": 4,
-      "xp": 12100
-    },
     "Riah": {
+      "sira": 4,
+      "xp": 12120
+    },
+    "Nightie": {
       "sira": 5,
-      "xp": 12070
+      "xp": 12100
     },
     "Akhilleus": {
       "sira": 6,
