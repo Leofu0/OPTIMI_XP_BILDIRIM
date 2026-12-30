@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-30 18:20:52",
+  "son_guncelleme": "2026-12-30 18:26:14",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -45,41 +45,41 @@
       "sira": 11,
       "xp": 8050
     },
-    "Pauble": {
+    "Shiba": {
       "sira": 12,
-      "xp": 7500
+      "xp": 7650
     },
-    "Paramore": {
+    "Pauble": {
       "sira": 13,
       "xp": 7500
     },
-    "birkk": {
+    "Paramore": {
       "sira": 14,
+      "xp": 7500
+    },
+    "birkk": {
+      "sira": 15,
       "xp": 7450
     },
     "Leofu": {
-      "sira": 15,
+      "sira": 16,
       "xp": 7350
     },
     "TheSertey": {
-      "sira": 16,
+      "sira": 17,
       "xp": 7300
     },
     "MKS": {
-      "sira": 17,
+      "sira": 18,
       "xp": 7250
     },
     "izzy": {
-      "sira": 18,
-      "xp": 7200
-    },
-    "silver.scrapes": {
       "sira": 19,
       "xp": 7200
     },
-    "Shiba": {
+    "silver.scrapes": {
       "sira": 20,
-      "xp": 7150
+      "xp": 7200
     }
   }
 }
