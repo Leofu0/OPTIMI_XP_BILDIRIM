@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31 16:51:16",
+  "son_guncelleme": "2026-12-31 16:55:46",
   "ilk_30_tablosu": {
     "tarkinox": {
       "sira": 1,
@@ -33,21 +33,21 @@
       "sira": 8,
       "xp": 9800
     },
-    "Rhaaeegar": {
+    "kosbadaro1": {
       "sira": 9,
+      "xp": 8700
+    },
+    "Rhaaeegar": {
+      "sira": 10,
       "xp": 8600
     },
     "BrokenNeck": {
-      "sira": 10,
+      "sira": 11,
       "xp": 8500
     },
     "birkk": {
-      "sira": 11,
-      "xp": 8350
-    },
-    "kosbadaro1": {
       "sira": 12,
-      "xp": 8150
+      "xp": 8350
     },
     "MKS": {
       "sira": 13,
